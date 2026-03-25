@@ -1,0 +1,63 @@
+nav,.buy1,footer{
+    background-color: #023B6D;
+}
+            
+.searchbutton{
+border-radius: 0%;
+border: 1px dotted rgb(164, 160, 160);
+background-color:#0F4574;
+}
+.update,.built {
+    border: 1px solid #e2ebf5;
+    background: #f9fbfd;
+}
+.button{ border-radius: 5px;
+    background-color: #0364B8;
+    border-color: #0364B8;
+}
+.btn{
+    background-color: #00A6E8;
+    border-radius: 5px;
+}
+h3,strong,h1,h5,.detail{
+    color: #023B6D;
+
+}
+.texsup,del,.iconcross ,.para {
+    color: #888888;
+}
+i,.icon{
+    color:rgb(60, 58, 58);
+}
+
+span{font-weight: bold;
+    color: #023B6D;
+}
+.consulting{
+     border-color:  #e3e9f0; 
+}
+element:hover{
+    border:1px solid  #0364B8;
+}
+.col3{
+    background-image: url(https://bootstrapmade.com/assets/img/pro.webp);
+    background: transparent;
+}
+.best{
+    position: relative;
+    top:28px;
+    left:115px;
+    border-radius: 50%;
+}
+.news{
+    background-color: #F4FAFF;
+}
+.fa-twitter,
+.fa-facebook-f,
+.fa-wifi ,
+.fa-envelope {
+    background-color:rgba(255, 255, 255, .2); 
+}
+.buybutton{
+    background-color:#00D96A ;
+}
